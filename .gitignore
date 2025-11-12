@@ -37,6 +37,8 @@ tags
 
 # DB files
 data/
+*.db
+*.sqlite3
 
 # ollama related
 ollama_models/
