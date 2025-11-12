@@ -1,0 +1,25 @@
+[project]
+name = "job-application-analyzer"
+version = "0.1.0"
+description = "A Python application to analyze job application emails using the Gemini API."
+authors = [
+    { name = "Developer", email = "dev@example.com" },
+]
+requires-python = ">=3.9"
+dependencies = [
+    "google-genai",
+    "python-dotenv",
+    "beautifulsoup4",
+    "IMAPClient>=3.0.0",
+    "tqdm",
+    "pyzmail36>=1.0.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+]
+
+[tool.uv]
+# Optional: uv configuration can go here

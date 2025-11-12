@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      target: development
+    container_name: job-analyzer-app
+    volumes:
+      - ./src:/app/src
+      - ./job_applications.db:/app/job_applications.db
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    depends_on:
+      - ollama
+    stdin_open: true
+    tty: true
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: job-analyzer-ollama
+    volumes:
+      - ollama_data:/root/.ollama
+    ports:
+      - "11434:11434"
+
+volumes:
+  ollama_data:
