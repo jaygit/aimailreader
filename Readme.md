@@ -110,7 +110,7 @@ The application's architecture is divided into two primary stages: **Email Sync*
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/job-application-analyser.git
+git clone https://github.com/jaygit/job-application-analyser.git
 cd job-application-analyser
 ```
 
